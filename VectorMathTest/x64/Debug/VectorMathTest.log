@@ -1,0 +1,2 @@
+﻿  VectorMathTest.cpp
+C:\Users\Pommes\Forsbergs\C++\vectormath-cpp-sfritzon\VectorMathTest\VectorMathTest.cpp(1,1): error C1041: cannot open program database 'C:\Users\Pommes\Forsbergs\C++\vectormath-cpp-sfritzon\VectorMathTest\x64\Debug\vc143.pdb'; if multiple CL.EXE write to the same .PDB file, please use /FS

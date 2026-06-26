@@ -1,0 +1,8 @@
+﻿  VectorMathTest.cpp
+     Creating library C:\Users\Pommes\Forsbergs\C++\vectormath-cpp-sfritzon\VectorMathematics\x64\Release\VectorMathTest.lib and object C:\Users\Pommes\Forsbergs\C++\vectormath-cpp-sfritzon\VectorMathematics\x64\Release\VectorMathTest.exp
+  Generating code
+  Previous IPDB and IOBJ mismatch, fall back to full compilation.
+C:\Users\Pommes\Forsbergs\C++\vectormath-cpp-sfritzon\VectorMathematics\VectorMath.cpp(388): warning C4715: 'Vector3Slerp': not all control paths return a value
+  All 63 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  VectorMathTest.vcxproj -> C:\Users\Pommes\Forsbergs\C++\vectormath-cpp-sfritzon\VectorMathematics\x64\Release\VectorMathTest.exe
